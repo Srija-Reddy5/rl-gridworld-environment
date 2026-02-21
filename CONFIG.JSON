@@ -1,0 +1,7 @@
+{
+    "grid_size": 6,
+    "num_obstacles": 4,
+    "goal_reward": 20,
+    "step_penalty": -1,
+    "obstacle_penalty": -5
+}
